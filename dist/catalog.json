@@ -1,0 +1,2144 @@
+{
+  "schemaVersion": 2,
+  "version": "2027-01-01.1",
+  "generatedAt": "2027-01-01",
+  "name": "عرّبها — كتالوج التعريبات العام",
+  "policy": {
+    "price": "free",
+    "statement": "كل التعريبات مجانية للجميع نهائيًا — لا بيع ولا إعلانات ولا عضوية ولا انتظار مصطنع ولا مفتاح API ولا حساب إجباري للتنزيل أو التثبيت.",
+    "rights": "لا نوزّع ملفات ألعاب ولا نصوصًا أصلية مستخرجة؛ الرقع والحزم تُطبق على نسخة اللاعب الرسمية. تعريب غيرنا لا يُوزّع إلا برخصة أو إذن موثق مع النسبة لصاحبه. التعريبات غير رسمية وغير مرتبطة بمطوّري الألعاب.",
+    "banRisk": "ألعاب عالية خطر الحظر لا تظهر في هذا الكتالوج أصلًا.",
+    "testHonesty": "حالة اختبار كل تعريب مكتوبة كما هي؛ «غير مختبر داخل اللعبة» تعني ذلك حرفيًا."
+  },
+  "counts": {
+    "total": 46,
+    "downloadable": 7,
+    "withheld": 1,
+    "inTranslation": 38
+  },
+  "games": {
+    "moonlighter": {
+      "id": "moonlighter",
+      "title": "Moonlighter",
+      "arabicTitle": "مونلايتر",
+      "status": "installable-in-app",
+      "installableInApp": true,
+      "version": "v2",
+      "gameVersion": "1.15.8",
+      "engine": "Unity (Mono)",
+      "terms": 3423,
+      "price": "free",
+      "originalFileSha256": "e2cf313716f2c3e8cde9391b26942b2a36f5d0b14d70e608b39528bdf8da43f1",
+      "rights": "تعريب مجتمع غير رسمي من الصفر، مجاني للجميع نهائيًا، غير مرتبط بـDigital Sun.",
+      "notes": "رقعة فرق zstd تُطبق على ملف اللاعب الأصلي بعد التحقق من بصمته؛ لا نوزّع ملف اللعبة. اختر English داخل اللعبة، فالعربية مكانها.",
+      "source": "ترجمة عرّبها من نصوص اللعبة الأصلية (من الصفر)",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها",
+      "testStatus": {
+        "code": "partially-tested",
+        "note": "v1 مختبر داخل اللعبة، وv2 بانتظار اختبار داخل اللعبة"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "اختر English داخل اللعبة، فالعربية مكانها."
+      ],
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "أكشن تقمص أدوار",
+      "description": "تاجر نهارًا ومغامر في الأقبية ليلًا.",
+      "officialArabic": false,
+      "category": "إندي",
+      "categories": [
+        "إندي",
+        "أكشن",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "zstd-diff-patch",
+        "files": [
+          {
+            "style": "formal",
+            "url": "patches/moonlighter-formal.patch.zst",
+            "sizeBytes": 155656,
+            "sha256": "124b7479406995ecc548106d39fca8838148fb905bcc58a905917a5f68567ac3",
+            "outputSha256": "6b395ee3074a17c299100e29d9193c829facbc8b25b0a66123bc7da1abb5d191"
+          },
+          {
+            "style": "saudi",
+            "url": "patches/moonlighter-saudi.patch.zst",
+            "sizeBytes": 151995,
+            "sha256": "91caa2260ff65c310dacf69578a40e336d8b1295ffe70e8764eb76d95af94a78",
+            "outputSha256": "a7c48943eb6b6bbbd95871d304fce39dd4e7e9df211d75ee78c5bee626775d18"
+          },
+          {
+            "style": "mixed",
+            "url": "patches/moonlighter-mixed.patch.zst",
+            "sizeBytes": 154433,
+            "sha256": "dace7c5d2ee651657f569d9e475dd17df6abb0deef679988f40573bc271fc8a5",
+            "outputSha256": "697a24c27efa5a35af6773ed977ccd1931007aa1d69f98e088fec4982a29ce83"
+          }
+        ],
+        "originalFileSha256": "e2cf313716f2c3e8cde9391b26942b2a36f5d0b14d70e608b39528bdf8da43f1",
+        "note": "رقعة فرق تُطبق على ملف نسخة اللاعب الرسمية بعد التحقق من بصمته؛ لا نوزّع ملف اللعبة."
+      }
+    },
+    "the-duskbloods": {
+      "id": "the-duskbloods",
+      "title": "The Duskbloods",
+      "arabicTitle": "ذا داسك بلودز",
+      "status": "withheld-rights-review",
+      "installableInApp": false,
+      "version": "v2",
+      "edition": "Network Test",
+      "texts": 2101,
+      "styles": [
+        "formal"
+      ],
+      "price": "free",
+      "rights": "مبني على إطار تعريب V7dt1/axxx503 وشرطه غير تجاري: لا يُباع بصيغته هذه، والاستعمال التجاري يحتاج اتفاق تقاسم أرباح مع صاحب الإطار. تعريب مجتمع غير رسمي وغير مرتبط بـFromSoftware أو Nintendo. خط Tajawal برخصة SIL OFL 1.1.",
+      "notes": "طبقة مود LayeredFS قابلة للإزالة دون لمس ملفات اللعبة الأصلية، بمثبّت ومزيل داخل الحزمة.",
+      "source": "ترجمة عرّبها على إطار تعريب V7dt1/axxx503",
+      "rightsType": "restricted-free",
+      "license": "شرط صاحب الإطار غير تجاري: توزيع مجاني فقط ولا بيع بصيغته هذه؛ خط Tajawal برخصة SIL OFL 1.1",
+      "attribution": "V7dt1/axxx503 (إطار التعريب) + فريق عرّبها (الترجمة)",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبر بعد"
+      },
+      "warnings": [
+        "غير مختبر بعد.",
+        "لا يُباع بصيغته هذه لشرط إطار التعريب غير التجاري."
+      ],
+      "platforms": [
+        "Switch 2 (محاكي/نسخة اختبار)"
+      ],
+      "genre": "أكشن تقمص أدوار",
+      "description": "اختبار شبكة للعبة FromSoftware القادمة.",
+      "officialArabic": false,
+      "category": "أكشن",
+      "categories": [
+        "أكشن",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "withheld",
+        "files": [],
+        "reason": "محجوبة عن التوزيع العام: الحزمة الحالية تحتوي ملفات بيانات معدّلة من اللعبة نفسها (.dcx) وشرط صاحب إطار التعريب غير تجاري؛ لا تُنشر حتى مراجعة حقوق وبناء رقعة فرق لا تحمل ملفات لعبة."
+      }
+    },
+    "hades": {
+      "id": "hades",
+      "title": "Hades",
+      "arabicTitle": "هيدز",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Supergiant (خاص)",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch",
+        "iOS"
+      ],
+      "genre": "روغ لايك",
+      "description": "هروب من العالم السفلي بقتال سريع وقصة تتقدم مع كل محاولة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/hades/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "روغلايك",
+      "categories": [
+        "روغلايك",
+        "إندي",
+        "أكشن"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "hollow-knight": {
+      "id": "hollow-knight",
+      "title": "Hollow Knight",
+      "arabicTitle": "هولو نايت",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "ميترويدفانيا",
+      "description": "استكشاف مملكة حشرات ساقطة بقتال دقيق وخريطة مترابطة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/hollow-knight/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "إندي",
+      "categories": [
+        "إندي",
+        "مغامرات",
+        "منصات"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "celeste": {
+      "id": "celeste",
+      "title": "Celeste",
+      "arabicTitle": "سيليست",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Monocle/FNA",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "منصات",
+      "description": "تسلق جبل بمنصات صعبة وقصة عن القلق والمثابرة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "لا نصوص عندنا بعد؛ تُترجم من الأصل المشروع عند وصول نصوص مستخرج من لاعب يملك اللعبة، أو من ترجمة مرخصة/مأذونة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — تعريب mjs19999 CC BY-NC-ND 4.0 مشاركة حرفية منسوبة فقط عبر رابط GameBanana، التعديل ممنوع؛ ترجمتنا تحتاج نصوص مستخرج"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "ترجمة عرّبها 0% (تحتاج نصوص مستخرج). تعريب mjs19999 v1.0.1 برخصة CC BY-NC-ND 4.0: رابط خارجي منسوب للمشاركة الحرفية فقط، التعديل ممنوع، ولا إعادة استضافة قبل جلب الملف الأصلي حرفيًا والتحقق من بصمته (VERBATIM-SHARE.md)",
+      "category": "منصات",
+      "categories": [
+        "منصات",
+        "إندي",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "undertale": {
+      "id": "undertale",
+      "title": "Undertale",
+      "arabicTitle": "أندرتيل",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "GameMaker",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "تقمص أدوار يمكن إنهاؤه دون قتل أحد، بحوارات ذكية.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/undertale/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "قصصي",
+      "categories": [
+        "قصصي",
+        "إندي",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "deltarune": {
+      "id": "deltarune",
+      "title": "Deltarune",
+      "arabicTitle": "دلتارون",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "GameMaker",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Switch"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "فصول متتابعة من عالم موازٍ لروح Undertale.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "فصول جديدة قد تكسر الرقعة وتحتاج تحديثًا."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/deltarune/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "قصصي",
+      "categories": [
+        "قصصي",
+        "إندي",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "stardew-valley": {
+      "id": "stardew-valley",
+      "title": "Stardew Valley",
+      "arabicTitle": "ستارديو فالي",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "MonoGame",
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "محاكاة مزرعة",
+      "description": "مزرعة وعلاقات واستكشاف على إيقاع الفصول.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "لا نصوص عندنا بعد؛ تُترجم من الأصل المشروع عند وصول نصوص مستخرج من لاعب يملك اللعبة، أو من ترجمة مرخصة/مأذونة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% لنص اللعبة — واجهات SMAPI وAutomate وChests Anywhere مترجمة 166/166 مفتاحًا مرخصًا منسوبًا لـPathoschild؛ نص اللعبة بانتظار نصوص مستخرج"
+      },
+      "styles": [],
+      "warnings": [
+        "تعاوني أونلاين: يفضّل توافق نسخ اللاعبين."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "نص اللعبة 0% (لا مصدر مشروع؛ يحتاج نصوص مستخرج). واجهات إضافات مرخصة مترجمة بثلاثة أنواع: SMAPI ‏29/29 LGPL-3.0 + Automate ‏52/52 وChests Anywhere ‏85/85 MIT، كلها منسوبة لـPathoschild؛ المجموع 166 مفتاحًا، الحزمة في arabha-translations/stardew-valley/",
+      "category": "محاكاة",
+      "categories": [
+        "محاكاة",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "baldurs-gate-3": {
+      "id": "baldurs-gate-3",
+      "title": "Baldur's Gate 3",
+      "arabicTitle": "بالدرز غيت 3",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Divinity 4.0",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "تقمص أدوار ضخم بخيارات وحوارات هائلة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "حجم نص هائل؛ وتوجد ترجمة عربية جماهيرية على Nexus أذونات إعادة توزيعها غير ظاهرة، فهي مرجع طلب لا مصدر أخذ."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/baldurs-gate-3/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "persona-5-royal": {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "arabicTitle": "بيرسونا 5 رويال",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Atlus (خاص)",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "حياة طالب وسرقة قلوب في طوكيو بأسلوب بصري صارخ.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "حماية Denuvo؛ وتوجد ترجمة عربية جماهيرية كاملة من Enma World فلا نكرر شغلهم."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/persona-5-royal/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "risk-of-rain-2": {
+      "id": "risk-of-rain-2",
+      "title": "Risk of Rain 2",
+      "arabicTitle": "ريسك أوف رين 2",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "v1",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "روغ لايك",
+      "description": "قتال تعاوني وغنائم تتراكم حتى تنفجر القوة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "ترجمة Jaosnake (P.E.L.E) برخصة CC BY 4.0؛ الرسمي كما هو منسوبًا، والعامي/المختلط اشتقاق لهجي موثق من عرّبها (تغيّر 1,186 مدخلًا)",
+      "rightsType": "open-source-licensed",
+      "license": "CC BY 4.0 — مجاني للجميع نهائيًا مع نسبة Jaosnake ورابط المصدر وبيان التغيير",
+      "attribution": "Jaosnake (P.E.L.E) + اشتقاق لهجي: فريق عرّبها",
+      "testStatus": {
+        "code": "untested",
+        "note": "فحص جودة صفر مفقود/زائد/اختلاف متغيرات؛ غير مختبر داخل اللعبة، يحتاج P.E.L.E + R2API.Language"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "يحتاج P.E.L.E + R2API.Language.",
+        "غير مختبر داخل اللعبة بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "",
+      "entries": 5627,
+      "category": "روغلايك",
+      "categories": [
+        "روغلايك",
+        "شوتر",
+        "تعاوني",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "package",
+        "sanitized": {
+          "removedOriginalTexts": [
+            "risk-of-rain-2/source.json"
+          ],
+          "fromPackageSha256": "116ee82070a37d839dcb2dc5a0dc8cf159e85a023ecb2eba5a4df1f0e78de52f",
+          "note": "أُعيدت الحزمة دون ملف النصوص الأصلية؛ الترجمة والنسبة والرخصة دون تغيير."
+        },
+        "files": [
+          {
+            "url": "packages/Risk-of-Rain-2-Arabic.zip",
+            "sizeBytes": 929756,
+            "sha256": "b2eaeb9dcb0a93d417b5ef7e72c240612017c45f3be18c8e8595755c4d1d83e5"
+          }
+        ]
+      }
+    },
+    "dead-cells": {
+      "id": "dead-cells",
+      "title": "Dead Cells",
+      "arabicTitle": "ديد سيلز",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Heaps/Haxe",
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "روغ لايك",
+      "description": "قتال سريع وخرائط متغيرة وموت يعيدك للبداية.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/dead-cells/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "روغلايك",
+      "categories": [
+        "روغلايك",
+        "إندي",
+        "منصات"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "vampire-survivors": {
+      "id": "vampire-survivors",
+      "title": "Vampire Survivors",
+      "arabicTitle": "فامباير سيرفايفرز",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "v1",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "نجاة",
+      "description": "حشود لا تنتهي وأسلحة تتطور تلقائيًا.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "جدول التوطين العام الرسمي من Poncle (883 مدخلًا، 9 جداول، ما قبل 1.0) ترجمته عرّبها رسمي/عامي/مختلط",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها؛ نصوص المصدر Poncle",
+      "testStatus": {
+        "code": "untested",
+        "note": "100% من المصدر الرسمي العام، لا تعريب كامل لنسخة 1.17 وإضافاتها؛ غير مختبر داخل اللعبة"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "المصدر الرسمي العام ما قبل 1.0؛ نصوص النسخة الحالية والإضافات تحتاج نصوص مستخرج.",
+        "غير مختبر داخل اللعبة بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "",
+      "entries": 883,
+      "category": "روغلايك",
+      "categories": [
+        "روغلايك",
+        "إندي",
+        "نجاة"
+      ],
+      "distribution": {
+        "kind": "package",
+        "sanitized": {
+          "removedOriginalTexts": [
+            "vampire-survivors/source.json"
+          ],
+          "fromPackageSha256": "92da27659da81e0f4dd3b6b9b50b8c8521901d1593e6a83f0f051be36052768f",
+          "note": "أُعيدت الحزمة دون ملف النصوص الأصلية؛ الترجمة والنسبة والرخصة دون تغيير."
+        },
+        "files": [
+          {
+            "url": "packages/Vampire-Survivors-Arabic.zip",
+            "sizeBytes": 49212,
+            "sha256": "40b62b44079127501f0bdffffb7e0bb3fe1d91abb8dbbd2f9099f2993f106263"
+          }
+        ]
+      }
+    },
+    "balatro": {
+      "id": "balatro",
+      "title": "Balatro",
+      "arabicTitle": "بالاترو",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "LÖVE",
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "ورق روغ لايك",
+      "description": "بوكر يتحول لآلة نقاط مجنونة ببطاقات جوكر.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/balatro/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "روغلايك",
+      "categories": [
+        "روغلايك",
+        "إندي",
+        "ورق"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "dave-the-diver": {
+      "id": "dave-the-diver",
+      "title": "Dave the Diver",
+      "arabicTitle": "ديف ذا دايفر",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Switch"
+      ],
+      "genre": "مغامرة",
+      "description": "غوص نهارًا وإدارة مطعم سوشي ليلًا.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/dave-the-diver/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "مغامرات",
+      "categories": [
+        "مغامرات",
+        "إندي",
+        "محاكاة"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "sea-of-stars": {
+      "id": "sea-of-stars",
+      "title": "Sea of Stars",
+      "arabicTitle": "سي أوف ستارز",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch",
+        "Android",
+        "iOS"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "تقمص أدوار كلاسيكي بروح حديثة وقتال بالتناوب.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/sea-of-stars/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "إندي",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "chained-echoes": {
+      "id": "chained-echoes",
+      "title": "Chained Echoes",
+      "arabicTitle": "تشيند إيكووز",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "تقمص أدوار ياباني بقصة ناضجة وعالم واسع.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/chained-echoes/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "إندي",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "omori": {
+      "id": "omori",
+      "title": "Omori",
+      "arabicTitle": "أوموري",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "RPG Maker MV",
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "مغامرة نفسية بين حلم وواقع.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "صور نصية مرسومة تحتاج معالجة خاصة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/omori/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "قصصي",
+      "categories": [
+        "قصصي",
+        "إندي",
+        "رعب",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "pizza-tower": {
+      "id": "pizza-tower",
+      "title": "Pizza Tower",
+      "arabicTitle": "بيتزا تاور",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "GameMaker",
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "genre": "منصات",
+      "description": "منصات سريعة برسوم كرتونية فوضوية.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/pizza-tower/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "منصات",
+      "categories": [
+        "منصات",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "ultrakill": {
+      "id": "ultrakill",
+      "title": "Ultrakill",
+      "arabicTitle": "ألتراكيل",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "1.0.0",
+      "engine": "Unity",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "تصويب",
+      "description": "تصويب سريع بأسلوب ريترو وحركة لا تهدأ.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قالب UltrakULL en-GB.json (2523 نصًا) من ClearwaterUK برخصة MIT، مترجمًا كاملًا بثلاثة أنواع؛ الحزمة ترجمة فقط بلا ملفات لعبة",
+      "rightsType": "open-source-licensed",
+      "license": "MIT (قالب UltrakULL) — مجاني للجميع نهائيًا، لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "Clearwater (مبدع UltrakULL الأصلي)؛ الترجمة العربية فريق عرّبها",
+      "testStatus": {
+        "code": "untested",
+        "note": "100% من قالب UltrakULL (2523/2523) بثلاثة أنواع، فحص جودة صفر مفقود/زائد/فارغ/اختلاف وسوم ومتغيرات؛ غير مختبر داخل اللعبة بعد، يحتاج UltrakULL/BepInEx"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "ما زالت وصولًا مبكرًا؛ التحديثات قد تكسر الرقعة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نسختك الرسمية + UltrakULL/BepInEx",
+      "translationProgressPercent": 100,
+      "translationNote": "2523/2523 نص قالب UltrakULL مترجمة بثلاثة أنواع؛ 3 تحيات موسمية تُركت كما هي بحد المالك؛ فحص جودة صفر مفقود/زائد/فارغ/اختلاف وسوم؛ غير مختبر داخل اللعبة، يحتاج UltrakULL/BepInEx",
+      "category": "شوتر",
+      "categories": [
+        "شوتر",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "package",
+        "files": [
+          {
+            "url": "packages/Ultrakill-Arabic-v1.0.0.zip",
+            "sizeBytes": 255040,
+            "sha256": "d24a768d2e8e176ab38c9aa738fb176e017a0ae8f010ad7868a52eca6277f327"
+          }
+        ]
+      }
+    },
+    "lethal-company": {
+      "id": "lethal-company",
+      "title": "Lethal Company",
+      "arabicTitle": "ليثال كومباني",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "رعب تعاوني",
+      "description": "جمع خردة من أقمار مرعبة مع الأصدقاء.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "تعاوني أونلاين: يفضّل توافق نسخ اللاعبين، ولا تعديل على سيرفرات رسمية."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/lethal-company/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "رعب",
+      "categories": [
+        "رعب",
+        "تعاوني",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "content-warning": {
+      "id": "content-warning",
+      "title": "Content Warning",
+      "arabicTitle": "كونتنت وورنينغ",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "genre": "رعب تعاوني",
+      "description": "تصوير مقاطع مرعبة لتصبح مشهورًا مع الفريق.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "تعاوني أونلاين: يفضّل توافق نسخ اللاعبين."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/content-warning/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "رعب",
+      "categories": [
+        "رعب",
+        "تعاوني",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "palworld": {
+      "id": "palworld",
+      "title": "Palworld",
+      "arabicTitle": "بال وورلد",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unreal Engine 5",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "genre": "نجاة",
+      "description": "نجاة وبناء ومخلوقات قابلة للاصطياد والعمل.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "أونلاين: لا رقع ملفات على سيرفرات رسمية؛ الرقعة للعب المحلي/الخاص فقط."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/palworld/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "نجاة",
+      "categories": [
+        "نجاة",
+        "تعاوني",
+        "مغامرات"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "manor-lords": {
+      "id": "manor-lords",
+      "title": "Manor Lords",
+      "arabicTitle": "مانور لوردز",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unreal Engine 5",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "استراتيجية",
+      "description": "بناء مدينة قرون وسطى وإدارة موارد ومعارك.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "وصول مبكر؛ التحديثات قد تكسر الرقعة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/manor-lords/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "استراتيجية",
+      "categories": [
+        "استراتيجية",
+        "محاكاة",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "ddlc": {
+      "id": "ddlc",
+      "title": "Doki Doki Literature Club!",
+      "arabicTitle": "نادي الأدب",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Ren'Py",
+      "platforms": [
+        "PC",
+        "كونسول",
+        "Android",
+        "iOS"
+      ],
+      "genre": "رواية بصرية",
+      "description": "رواية بصرية تبدأ لطيفة وتنقلب.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "محتوى نفسي ثقيل؛ وتوجد ترجمة جماهيرية للأصلية لا تُؤخذ بلا إذن."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/ddlc/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "قصصي",
+      "categories": [
+        "قصصي",
+        "رعب",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "cassette-beasts": {
+      "id": "cassette-beasts",
+      "title": "Cassette Beasts",
+      "arabicTitle": "كاسيت بيستس",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Godot",
+      "platforms": [
+        "PC",
+        "Xbox",
+        "Switch",
+        "Android",
+        "iOS"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "اصطياد وحوش وتحوّل إليها بأشرطة كاسيت.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "أونلاين اختياري: يفضّل توافق النسخ."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/cassette-beasts/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "infra": {
+      "id": "infra",
+      "title": "INFRA",
+      "arabicTitle": "إنفرا",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Source",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "مغامرة",
+      "description": "فحص بنية تحتية منهارة وحل ألغاز هندسية.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/infra/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "مغامرات",
+      "categories": [
+        "مغامرات",
+        "إندي",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "chrono-trigger": {
+      "id": "chrono-trigger",
+      "title": "Chrono Trigger",
+      "arabicTitle": "كرونو تريغر",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "خاص (SNES/DS)",
+      "platforms": [
+        "PC",
+        "Android",
+        "iOS",
+        "محاكي"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "كلاسيكية سفر عبر الزمن من عصر SNES.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "رقعة محاكي على نسخة يملكها اللاعب فقط؛ لا نوزع ROM ولا ملفات لعبة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/chrono-trigger/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "potion-craft": {
+      "id": "potion-craft",
+      "title": "Potion Craft: Alchemist Simulator",
+      "arabicTitle": "بوشن كرافت",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "كونسول"
+      ],
+      "genre": "محاكاة",
+      "description": "خلط جرعات وبيعها في متجر كيميائي.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "توجد ترجمة عربية كاملة على Nexus؛ أذونات إعادة توزيعها غير ظاهرة فهي مرجع طلب وفحص أذونات لا مصدر أخذ بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/potion-craft/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "محاكاة",
+      "categories": [
+        "محاكاة",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "enslaved": {
+      "id": "enslaved",
+      "title": "ENSLAVED: Odyssey to the West",
+      "arabicTitle": "إنسليفد",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unreal Engine 3",
+      "platforms": [
+        "PC",
+        "PlayStation"
+      ],
+      "genre": "أكشن مغامرة",
+      "description": "رحلة ما بعد نهاية العالم مع رفيقة وروبوتات.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "توجد حزمة عربية كاملة على Nexus؛ أذونات إعادة توزيعها غير ظاهرة فهي مرجع طلب لا مصدر أخذ بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/enslaved/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "مغامرات",
+      "categories": [
+        "مغامرات",
+        "قصصي",
+        "أكشن"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "ff7-rebirth": {
+      "id": "ff7-rebirth",
+      "title": "Final Fantasy VII Rebirth",
+      "arabicTitle": "فاينل فانتسي 7 ريبيرث",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unreal Engine 4",
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "genre": "تقمص أدوار",
+      "description": "الجزء الثاني من إعادة صنع FF7 بعالم مفتوح.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "توجد ترجمة عربية كاملة على Nexus؛ أذونات إعادة توزيعها غير ظاهرة فهي مرجع طلب لا مصدر أخذ بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/ff7-rebirth/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "تقمص أدوار",
+      "categories": [
+        "تقمص أدوار",
+        "قصصي",
+        "أكشن"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "the-relic-first-guardian": {
+      "id": "the-relic-first-guardian",
+      "title": "The Relic: First Guardian",
+      "arabicTitle": "ذا ريليك",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unreal Engine",
+      "platforms": [
+        "PC",
+        "كونسول"
+      ],
+      "genre": "أكشن تقمص أدوار",
+      "description": "أكشن تقمص أدوار مظلم بمهام ورونز ومهارات.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "توجد ترجمة عربية على Nexus؛ أذونات إعادة توزيعها غير ظاهرة فهي مرجع طلب لا مصدر أخذ بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/the-relic-first-guardian/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "أكشن",
+      "categories": [
+        "أكشن",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "house-2": {
+      "id": "house-2",
+      "title": "House 2",
+      "arabicTitle": "هاوس 2",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "Unity",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "رعب",
+      "description": "رعب وغموض داخل بيت غريب.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تُترجم من الأصل عند وصول نصوص مستخرج أو إذن صاحب ترجمة",
+      "rightsType": "own",
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — الخطوة التالية: نصوص المستخرج الذكي من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة"
+      },
+      "styles": [],
+      "warnings": [
+        "توجد ترجمة عربية على Nexus؛ أذونات إعادة توزيعها غير ظاهرة فهي مرجع طلب لا مصدر أخذ بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "translationProgressPercent": 0,
+      "translationNote": "بحث المصادر والرخص موثق في arabha-translations/house-2/؛ لا مصدر مشروع قابل للأخذ بعد",
+      "category": "رعب",
+      "categories": [
+        "رعب",
+        "إندي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "rimworld": {
+      "id": "rimworld",
+      "title": "RimWorld",
+      "arabicTitle": "ريم وورلد",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "v1.2.0",
+      "engine": "Unity",
+      "platforms": [
+        "PC",
+        "كونسول"
+      ],
+      "genre": "محاكاة مستعمرة",
+      "description": "إدارة مستعمرة على كوكب بعيد وقصص تولد من المحاكاة.",
+      "price": "free",
+      "rights": "ترجمة مجتمع غير رسمية برخصة MIT من Better Rimworlds / Autonomo AI، مجانية للجميع نهائيًا مع النسبة وإبقاء LICENSE؛ خط Noto Sans Arabic برخصة SIL OFL 1.1. لا نوزع ملفات اللعبة وغير مرتبطين بـLudeon Studios.",
+      "source": "ترجمة Better Rimworlds / Autonomo AI برخصة MIT (إصدار v1.2.0)؛ فحصتها عرّبها آليًا ونظّفت ملفات التصحيح والمعاينة دون تغيير نصوص الترجمة.",
+      "rightsType": "open-source-licensed",
+      "license": "MIT (الترجمة والمود) + SIL OFL 1.1 (خط Noto Sans Arabic) — مجاني للجميع نهائيًا",
+      "attribution": "Better Rimworlds / Autonomo AI — https://github.com/BetterRimworlds/Rimworld-Arabic",
+      "testStatus": {
+        "code": "untested",
+        "note": "فحص آلي ناجح (541 XML سليمًا، 25,422 مدخلًا بلا فارغ، 24,587 بالعربية) وغير مختبر داخل اللعبة بعد؛ أول تشغيل هو الحكم على الخط والاتجاه"
+      },
+      "styles": [
+        "formal"
+      ],
+      "warnings": [
+        "يلزم مود Harmony مفعّلًا قبل RimWorld Arabic، والنسخة المدعومة RimWorld 1.6.",
+        "ثبّت خط Noto Sans Arabic المرفق على نظامك؛ في كود الإصدار الحالي خلل قد يمنع تفعيل الخط المخصص تلقائيًا، فإن ظهرت الحروف مربعات أو منفصلة فهذا سببه غالبًا.",
+        "غير مختبر داخل اللعبة عند عرّبها بعد، وبقيت 6 فقرات غير مترجمة عند المصدر؛ نصوص مودات أخرى تبقى بلغتها.",
+        "الحزمة مود MIT من صاحبها وتحتوي ملف DLL من المصدر؛ عميل عرّبها لا يشغّله أبدًا والتثبيت يدوي من اللاعب."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "",
+      "gameVersion": "1.6",
+      "entries": 25422,
+      "entriesWithArabic": 24587,
+      "sourceUrl": "https://github.com/BetterRimworlds/Rimworld-Arabic",
+      "notes": "مود قابل للإزالة: انسخ مجلد Rimworld-Arabic إلى Mods ثم فعّله واختر العربية من Options؛ التعليمات العربية الكاملة داخل الحزمة (README-AR.txt).",
+      "category": "محاكاة",
+      "categories": [
+        "محاكاة",
+        "استراتيجية"
+      ],
+      "distribution": {
+        "kind": "package",
+        "files": [
+          {
+            "url": "packages/RimWorld-Arabic-v1.2.0.zip",
+            "sizeBytes": 1642357,
+            "sha256": "554dc2e86782d5adb29682b98b474038bba64e75f7d98d8acf3c639080a29820"
+          }
+        ]
+      }
+    },
+    "endless-sky": {
+      "id": "endless-sky",
+      "title": "Endless Sky",
+      "arabicTitle": "إندلس سكاي",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "C++ (خاص)",
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "genre": "فضاء مفتوح المصدر",
+      "description": "استكشاف فضاء وتجارة وقتال، مجانية ومفتوحة المصدر بلا عربية.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "ترجمة عرّبها لملفات data/_ui الرسمية GPL-3.0: واجهة ومساعدة ورسائل وتقييمات كاملة و150/809 تلميحًا؛ المجموع 511/1170 (43.7%) بثلاثة أنواع كإضافة plugin محلية. اللعبة بلا نظام ترجمة رسمي",
+      "rightsType": "open-source-licensed",
+      "license": "GPL-3.0 (اللعبة) — ترجمتنا مجانية للجميع",
+      "attribution": "فريق عرّبها + مشروع Endless Sky",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 43.7% من نطاق _ui؛ خط اللعبة وتشكيل العربية وRTL غير مختبرين داخل اللعبة"
+      },
+      "styles": [],
+      "warnings": [
+        "غير مختبر داخل اللعبة بعد؛ قد تظهر الحروف منفصلة أو معكوسة لعدم دعم رسمي.",
+        "محتوى القصة والسفن والمهام خارج نطاق الترجمة الحالي."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "category": "مغامرات",
+      "categories": [
+        "مغامرات",
+        "استراتيجية"
+      ],
+      "entries": 511,
+      "translationProgressPercent": 43.7,
+      "translationNote": "511/1170 من نصوص _ui المستخرجة؛ التلميحات 150/809",
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "luanti": {
+      "id": "luanti",
+      "title": "Luanti (Minetest)",
+      "arabicTitle": "لوانتي",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "v1",
+      "engine": "Irrlicht/C++",
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "genre": "بناء مفتوح المصدر",
+      "description": "محرك بناء مكعبات مفتوح المصدر بعربيته الرسمية ناقصة.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "إكمال عرّبها للعربية الرسمية الناقصة على Weblate (محرك 1569/1569 + builtin ‏244/244) بثلاثة أنواع؛ العامي/المختلط اشتقاق معجمي موثق من الرسمي",
+      "rightsType": "open-source-licensed",
+      "license": "LGPL-2.1-or-later (المحرك) وCC-BY-SA-3.0 (ترجمات Weblate)",
+      "attribution": "مجتمع Luanti/Weblate + فريق عرّبها",
+      "testStatus": {
+        "code": "untested",
+        "note": "فحص جودة صفر مفقود/فارغ/اختلاف متغيرات؛ غير مختبر داخل اللعبة بعد"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "غير مختبر داخل اللعبة بعد.",
+        "انسخ luanti.mo إلى locale/ar/LC_MESSAGES و__builtin.ar.tr إلى builtin/locale بحسب تعليمات الحزمة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "",
+      "category": "بناء",
+      "categories": [
+        "بناء",
+        "محاكاة"
+      ],
+      "entries": 1813,
+      "translationProgressPercent": 100,
+      "translationNote": "1569/1569 محرك + 244/244 builtin؛ أُصلحت 9 ترجمات رسمية سابقة بمتغيرات معكوسة/خاطئة أو فارغة",
+      "distribution": {
+        "kind": "package",
+        "files": [
+          {
+            "url": "packages/Luanti-Arabic-v1.zip",
+            "sizeBytes": 410904,
+            "sha256": "507abafaec2a05dfd9451c97487a59d68716ac2d4d127b4068d45385d4f1eed5"
+          }
+        ]
+      }
+    },
+    "mindustry": {
+      "id": "mindustry",
+      "title": "Mindustry",
+      "arabicTitle": "مايندستري",
+      "status": "package-only",
+      "installableInApp": false,
+      "version": "v1",
+      "engine": "Java/Arc",
+      "platforms": [
+        "PC",
+        "Android",
+        "iOS"
+      ],
+      "genre": "دفاع أبراج مفتوح المصدر",
+      "description": "مصانع ودفاع أبراج واستراتيجية، مفتوحة المصدر.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "ترجمة عرّبها الكاملة لملف bundle.properties الرسمي (3496/3496) بثلاثة أنواع؛ العامي/المختلط اشتقاق معجمي موثق من الرسمي. حزمة محلية غير معتمدة رسميًا لأن Mindustry يرفض ترجمات AI كمساهمة رسمية",
+      "rightsType": "open-source-licensed",
+      "license": "GPL-3.0 (اللعبة) — ترجمتنا مجانية للجميع",
+      "attribution": "فريق عرّبها + مشروع Mindustry",
+      "testStatus": {
+        "code": "untested",
+        "note": "فحص جودة صفر مفقود/فارغ؛ غير مختبر داخل اللعبة، وتشكيل العربية وRTL غير مختبرين"
+      },
+      "styles": [
+        "formal",
+        "saudi",
+        "mixed"
+      ],
+      "warnings": [
+        "غير مختبر داخل اللعبة بعد؛ تشكيل الحروف واتجاه RTL قد لا يعملان كما يجب.",
+        "حزمة محلية من عرّبها وليست مساهمة رسمية معتمدة من Mindustry.",
+        "انسخ bundle.properties بجانب ملف اللعبة التنفيذي بحسب تعليمات الحزمة."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "",
+      "category": "استراتيجية",
+      "categories": [
+        "استراتيجية",
+        "تعاوني"
+      ],
+      "entries": 3496,
+      "translationProgressPercent": 100,
+      "translationNote": "3496/3496 مدخل bundle مترجمة بثلاثة أنواع",
+      "distribution": {
+        "kind": "package",
+        "files": [
+          {
+            "url": "packages/Mindustry-Arabic-v1.zip",
+            "sizeBytes": 384840,
+            "sha256": "87d2142fd5b8f9018f735144a330d3c4bf37d926da228d21b51f25f32ecf2453"
+          }
+        ]
+      }
+    },
+    "unciv": {
+      "id": "unciv",
+      "title": "Unciv",
+      "arabicTitle": "أنسيف",
+      "status": "in-translation",
+      "installableInApp": false,
+      "version": "—",
+      "engine": "LibGDX",
+      "platforms": [
+        "PC",
+        "Android"
+      ],
+      "genre": "استراتيجية مفتوحة المصدر",
+      "description": "إعادة صنع Civilization V مفتوحة المصدر للجوال والكمبيوتر.",
+      "price": "free",
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "source": "ترجمة عرّبها: واجهة كاملة 1857/1857 + خصائص وفلاتر ودبلوماسية وروابط مفاتيح؛ المجموع 2810/6590 (42.6%) من مفاتيح ملف لغة كامل، بثلاثة أنواع في حزمة ترجمة محلية. إطار اللعبة لا يدعم RTL رسميًا وإضافة لغة تحتاج تعديل كود اللعبة",
+      "rightsType": "open-source-licensed",
+      "license": "MPL-2.0 (اللعبة) — ترجمتنا مجانية للجميع",
+      "attribution": "فريق عرّبها + مشروع Unciv",
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 42.6%؛ لا دعم RTL رسمي ولا تركيب مود للغة جديدة، غير مختبر داخل اللعبة"
+      },
+      "styles": [],
+      "warnings": [
+        "لا دعم RTL رسمي في Unciv؛ الحزمة للمراجعة والمساهمة لا تركيب جاهز مضمون.",
+        "غير مختبر داخل اللعبة بعد."
+      ],
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "category": "استراتيجية",
+      "categories": [
+        "استراتيجية"
+      ],
+      "entries": 2810,
+      "translationProgressPercent": 42.6,
+      "translationNote": "2810/6590؛ الواجهة كاملة والباقي أسماء محتوى ومدن ودروس",
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "call-of-juarez-gunslinger": {
+      "id": "call-of-juarez-gunslinger",
+      "title": "Call of Juarez: Gunslinger",
+      "arabicTitle": "كول أوف خواريز: غانسلينغر",
+      "status": "in-translation",
+      "version": "research-2026-12-21",
+      "engine": "Chrome Engine 5",
+      "steamAppId": 204450,
+      "price": "free",
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية. لا تُؤخذ ترجمة أي فريق بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي.",
+      "source": "بحث 2026-12-21: لا عربية رسمية (9 لغات على Steam، الإنجليزية وحدها صوت كامل). تعريب مجتمعي كامل على Nexus من xSKADOOSHx (v1، 22 أكتوبر 2026، مثبت exe و4 خطوط) بلا رخصة/إذن إعادة توزيع ظاهر في الوصف؛ لم يُؤخذ منه شيء ولم يُنزَّل.",
+      "rightsType": "own",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص لاعب مالك تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن فريق قائم يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "attribution": "xSKADOOSHx (صاحب التعريب القائم؛ لا نسبة لعملنا لأنه لم يُستخدم)",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق فقط."
+      },
+      "styles": [],
+      "warnings": [
+        "حزم .pak في اللعبة مشفرة؛ لا نستخدم كلمات سر/مفاتيح منشورة ولا تجاوز حماية — المسار المشروع إذن صاحب التعريب أو نصوص مستخرجة من نسخة لاعب يملكها بأداة عرّبها التي ترسل النصوص فقط.",
+        "قسم Permissions and credits المنظم في Nexus لم يظهر محتواه في الاستخراج النصي؛ يُفحص من متصفح حي قبل أي حكم أوسع."
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation 3",
+        "Xbox 360",
+        "Nintendo Switch"
+      ],
+      "genre": "تصويب غربي من منظور الشخص الأول",
+      "description": "صائد جوائز يروي مطارداته لأخطر خارجي الغرب الأمريكي.",
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "progressPercent": 0,
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة. لا package لأن لا ترجمة مشروعة بعد — حزمة فارغة ادعاء كاذب. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "category": "شوتر",
+      "categories": [
+        "شوتر",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "bioshock-infinite": {
+      "id": "bioshock-infinite",
+      "title": "BioShock Infinite",
+      "arabicTitle": "بايوشوك إنفينيت",
+      "status": "in-translation",
+      "version": "research-2026-12-21",
+      "engine": "Unreal Engine 3 (معدّل بشدة من Irrational)",
+      "steamAppId": 8870,
+      "price": "free",
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية. لا تُؤخذ ترجمة أي فريق بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي.",
+      "source": "بحث 2026-12-21: لا عربية رسمية (12 لغة على Steam بلا عربية). تعريب قائم على Nexus «Arabic_Hesham» (أصل فريق عرب جيمرز ArGamerz، تحديث هشام، أكثر من 38,921 خانة على 706 ملفات بحسب الوصف) بلا رخصة إعادة توزيع؛ عبارة «يرجى الحفاظ على اعتمادات فريق عرب جيمرز وهشام عند إعادة نشر التعريب» طلب نسبة لا إذن صريح بالتخصيص/إعادة التوزيع، ولم يُؤخذ شيء.",
+      "rightsType": "own",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص لاعب مالك تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن فريق قائم يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "attribution": "فريق عرب جيمرز (الأصل) وهشام / Arabic_Hesham (التحديث) — لا نسبة لعملنا لأنه لم يُستخدم",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق فقط."
+      },
+      "styles": [],
+      "warnings": [
+        "عبارة الحفاظ على الاعتمادات عند إعادة النشر ليست رخصة ولا إذن تخصيص؛ يلزم إذن صريح من هشام ومن فريق عرب جيمرز معًا لأنه عمل مركّب.",
+        "قسم Permissions and credits المنظم في Nexus لم يظهر محتواه في الاستخراج النصي؛ يُفحص من متصفح حي قبل أي حكم أوسع."
+      ],
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux",
+        "PlayStation 3",
+        "Xbox 360",
+        "PlayStation 4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "تصويب سردي من منظور الشخص الأول",
+      "description": "بوكر ديويت في مدينة كولومبيا الطائرة باحثًا عن إليزابيث لتسديد دينه.",
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "progressPercent": 0,
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة. لا package لأن لا ترجمة مشروعة بعد — حزمة فارغة ادعاء كاذب. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "category": "شوتر",
+      "categories": [
+        "شوتر",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "peak": {
+      "arabicTitle": "بيك",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "description": "تسلق جبل مع الأصدقاء ككشافة ضائعين على جزيرة غامضة تتغير كل يوم.",
+      "engine": "Unity",
+      "genre": "تسلق تعاوني",
+      "id": "peak",
+      "installableInApp": false,
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "officialArabic": false,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2"
+      ],
+      "price": "free",
+      "progressPercent": 0,
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "rightsType": "own",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ التعريب القائم من iOsamai بلا رخصة إعادة توزيع ظاهرة وحزمته تستبدل ملفات لعبة، فلم يؤخذ منه شيء",
+      "status": "in-translation",
+      "steamAppId": "3527290",
+      "styles": [],
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — لا حزمة بعد وغير مختبرة داخل اللعبة"
+      },
+      "title": "PEAK",
+      "version": "—",
+      "warnings": [
+        "تعاوني أونلاين: لا Anti-Cheat ولا خطر حظر معروف لتعريب واجهة، والمطورون يدعمون المودات؛ لكن مودات الطرف العميل قد تسبب مشاكل لوبي خصوصًا مع لاعبي الكونسول، وتحديث اللعبة قد يكسر التعريب."
+      ],
+      "category": "تعاوني",
+      "categories": [
+        "تعاوني",
+        "إندي",
+        "مغامرات"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "nier-automata": {
+      "arabicTitle": "نير أوتوماتا",
+      "attribution": "فريق عرّبها (عند إنجازها)",
+      "description": "أندرويدات YoRHa يقاتلون الآلات لاستعادة أرض مدمرة.",
+      "engine": "Proprietary (PlatinumGames)",
+      "genre": "أكشن RPG",
+      "id": "nier-automata",
+      "installableInApp": false,
+      "license": "مجاني للجميع نهائيًا — لا بيع ولا إعلانات ولا انتظار",
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "officialArabic": false,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "price": "free",
+      "progressPercent": 0,
+      "rights": "تعريب مجتمع غير رسمي، مجاني للجميع نهائيًا، لا نوزع ملفات اللعبة؛ الرقعة على نسخة اللاعب الرسمية.",
+      "rightsType": "own",
+      "source": "قيد الترجمة: لا مصدر نصوص مشروع قابل للأخذ بعد؛ تعريب الحلم المتجدد (Allen Wouka) كامل لكن بلا رخصة إعادة توزيع ظاهرة، فلم يؤخذ منه شيء",
+      "status": "in-translation",
+      "steamAppId": "524220",
+      "styles": [],
+      "testStatus": {
+        "code": "not-ready",
+        "note": "قيد الترجمة 0% — لا حزمة بعد وغير مختبرة داخل اللعبة"
+      },
+      "title": "NieR:Automata",
+      "version": "—",
+      "warnings": [
+        "لعبة فردية بلا Anti-Cheat؛ التعريب المحلي قد يتعارض مع مودات أخرى فيفضل تجربته وحده أولًا."
+      ],
+      "category": "أكشن",
+      "categories": [
+        "أكشن",
+        "قصصي",
+        "تقمص أدوار"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "breathedge": {
+      "id": "breathedge",
+      "title": "Breathedge",
+      "arabicTitle": "بريث إيدج",
+      "status": "in-translation",
+      "version": "research-2026-12-21",
+      "engine": "Unreal Engine 4",
+      "steamAppId": 738520,
+      "price": "free",
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية. لا تُؤخذ ترجمة أي فريق بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي.",
+      "source": "بحث 2026-12-21: لا عربية رسمية (11 لغة على Steam بلا عربية، صوت إنجليزي/روسي). تعريب كامل قائم من فريق شيزر Shyizer (Nexus v1.0.3 وموقع smh.sa، أكثر من 7 آلاف نص بحسب الوصف) بلا رخصة/إذن إعادة توزيع ظاهر؛ صفحة حقوقهم تؤكد مجانيتهم وعدم بيعهم وخط Tajawal برخصة OFL 1.1، ورخصة الخط لا تشمل نص الترجمة. لم يُؤخذ شيء.",
+      "rightsType": "own",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص لاعب مالك تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن فريق قائم يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "attribution": "فريق شيزر Shyizer (صاحب التعريب القائم؛ لا نسبة لعملنا لأنه لم يُستخدم)",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق فقط."
+      },
+      "styles": [],
+      "warnings": [
+        "مجانية التعريب ورخصة خط Tajawal (SIL OFL 1.1) لا تمنحان إذن إعادة توزيع نص الترجمة أو تخصيصه.",
+        "قسم Permissions and credits المنظم في Nexus لم يظهر محتواه في الاستخراج النصي؛ يُفحص من متصفح حي قبل أي حكم أوسع."
+      ],
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PlayStation 4",
+        "Xbox One",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "genre": "نجاة ومغامرة ساخرة في الفضاء",
+      "description": "رجل عادي عالق بين حطام سفينة فضاء مع دجاجة خالدة وتابوت جده.",
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "progressPercent": 0,
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة. لا package لأن لا ترجمة مشروعة بعد — حزمة فارغة ادعاء كاذب. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "category": "نجاة",
+      "categories": [
+        "نجاة",
+        "مغامرات",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "troublemaker": {
+      "id": "troublemaker",
+      "title": "Troublemaker: Raise Your Gang",
+      "arabicTitle": "ترابل ميكر: ارفع عصابتك",
+      "status": "in-translation",
+      "version": "research-2026-12-21",
+      "engine": "Unreal Engine 4",
+      "steamAppId": 1498740,
+      "price": "free",
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية ولا مفتاح API. لا تُؤخذ ترجمة أي فريق بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي، ولا ملفات لعبة ولا تجاوز حماية.",
+      "source": "بحث 2026-12-21: لا عربية رسمية (Steam: الإنجليزية واجهة/ترجمة نصية والإندونيسية صوت كامل؛ نسخ الكونسول تضيف إسبانية ترجمة نصية). لم يُعثر على تعريب عربي قائم ولا ملفات توطين رسمية منشورة ولا مستودع ترجمة مفتوح المصدر على Nexus/GitHub. اللعبة مدفوعة ولا نسخة مالك متاحة هنا، فلم تُؤخذ نصوص ولم تُخترع.",
+      "rightsType": "own",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص لاعب يملك نسخة رسمية تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن المطور يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "attribution": "فريق عرّبها (عند إنجازها)؛ اللعبة © Gamecom Team وindie.io (Freedom Games سابقًا)",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق وغلاف فقط."
+      },
+      "styles": [],
+      "warnings": [
+        "لعبة فردية بلا Anti-Cheat معروف؛ التعريب المحلي على نسخة اللاعب الرسمية فقط.",
+        "النص الإنجليزي الرسمي نفسه فيه أخطاء وخلط إندونيسي بحسب المراجعات؛ عند الترجمة يُفضَّل التحقق من الإندونيسية الأصلية في المواضع الملتبسة.",
+        "محتوى اللعبة قتال عصابات مدارس وألفاظ قوية ومواضيع بالغين بحسب تصنيف Xbox (Mature 17+)؛ تُترجم النصوص كما هي دون تجميل يغيّر المعنى."
+      ],
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch",
+        "PlayStation 4",
+        "PlayStation 5"
+      ],
+      "genre": "أكشن مغامرات قتال شوارع (Beat 'em up) مدرسي",
+      "description": "طالب منقول جديد اسمه Budi يشق طريقه بالقتال إلى قمة مدرسة إندونيسية عبر بطولة عصابات الطلاب السنوية Raise Your Gang.",
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "progressPercent": 0,
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة. لا package لأن لا ترجمة مشروعة بعد — حزمة فارغة ادعاء كاذب. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "category": "أكشن",
+      "categories": [
+        "أكشن",
+        "إندي",
+        "قصصي"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "rogue-masters": {
+      "id": "rogue-masters",
+      "title": "Rogue Masters",
+      "arabicTitle": "روغ ماسترز",
+      "status": "in-translation",
+      "version": "research-2026-12-21",
+      "engine": "Unity (IL2CPP)",
+      "steamAppId": 1063590,
+      "price": "free",
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية ولا مفتاح API. لا تُؤخذ ترجمة أي فريق بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي، ولا ملفات لعبة ولا تجاوز حماية.",
+      "source": "بحث 2026-12-21: لا عربية رسمية (Steam: إنجليزية صوت كامل، برتغالية برازيلية وإسبانية واجهة/ترجمة). لم يُعثر على تعريب عربي قائم ولا ملفات توطين رسمية منشورة ولا مستودع ترجمة مفتوح المصدر. اللعبة مجانية اللعب على Steam منذ 10 يناير 2026، لكن تنزيل نسختنا المشروعة من هذه البيئة تعذّر (SteamCMD يحتاج مكتبات 32-بت غائبة، وDepotDownloader المجهول فشل اتصاله بـSteam3 بعد 10 محاولات)، فلا نصوص بعد ولم يُخترع شيء.",
+      "rightsType": "own",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص نسخة مجانية رسمية أو لاعب مالك تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن المطور يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "attribution": "فريق عرّبها (عند إنجازها)؛ اللعبة © Advance Garde وMain Leaf",
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق وغلاف فقط."
+      },
+      "styles": [],
+      "warnings": [
+        "لعبة تعاونية أونلاين حتى 6 لاعبين مع PvP؛ أي تعريب طرف عميل يجب أن يكون واجهة/نصوصًا فقط دون تعديل لعب، ويُحذَّر اللاعب أن تحديثات اللعبة أو قواعد الأونلاين قد تؤثر فيه.",
+        "Unity IL2CPP: بناء الرقعة يحتاج مسار مودات مشروعًا (مثل BepInEx IL2CPP) وفحص خط عربي وRTL داخل اللعبة قبل أي ادعاء جاهزية.",
+        "المطور أعلن أن إصدار 1.0 في يناير 2026 آخر إصدار وانتقل لمشروعه التالي؛ لا يُتوقع دعم رسمي أو عربية رسمية قادمة."
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "genre": "أكشن مغامرات تعاوني بقاء ضد موجات بقتال Souls-like",
+      "description": "تعاون حتى 6 لاعبين لقتال موجات أعداء متصاعدة ضد «الإنتروبيا» في حضارات مفقودة، بتخصيص واسع للشخصية والعتاد ودون مشتريات داخلية.",
+      "officialArabic": false,
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "progressPercent": 0,
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة ومحاولة تنزيل النسخة المجانية موثقة وفشلت لسبب بيئي. لا package لأن لا ترجمة مشروعة بعد — حزمة فارغة ادعاء كاذب. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "category": "تعاوني",
+      "categories": [
+        "تعاوني",
+        "إندي",
+        "أكشن",
+        "نجاة"
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    },
+    "ryse-son-of-rome": {
+      "arabicTitle": "رايز: ابن روما",
+      "attribution": "NovaQuest (صاحب التعريب القائم المزعوم؛ لا نسبة لعملنا لأنه لم يُستخدم)",
+      "categories": [
+        "قصصي",
+        "أكشن"
+      ],
+      "category": "قصصي",
+      "description": "الجندي الروماني ماريوس تيتوس ينتقم لعائلته ويدافع عن شرف روما في حملة سينمائية إلى بريطانيا.",
+      "engine": "CryEngine (4th generation)",
+      "genre": "أكشن ومغامرات قصصية تاريخية",
+      "id": "ryse-son-of-rome",
+      "license": "لا رخصة مستخدمة بعد: لم تُؤخذ أي ترجمة قائمة؛ عند الترجمة من نصوص لاعب مالك تكون ترجمتنا مجانية للجميع نهائيًا، وعند إذن NovaQuest يُحدَّث هذا الحقل بشرط إذنه حرفيًا.",
+      "needsFromPlayer": "نصوص مستخرج من لاعب يملك نسخة رسمية، أو إذن كتابي من صاحب ترجمة قائمة",
+      "notes": "التقدم 0% ترجمة؛ البحث والحقوق والغلاف مكتملة. لا package لأن لا ترجمة مشروعة بعد. styles فارغة حتى توجد ترجمة فعلية (المخطط رسمي/عامي/مختلط).",
+      "officialArabic": false,
+      "platforms": [
+        "PC",
+        "Xbox One"
+      ],
+      "price": "free",
+      "progressPercent": 0,
+      "rights": "تعريب مجتمعي غير رسمي مخطط له، مجاني كامل للجميع نهائيًا بلا بيع ولا إعلانات ولا انتظار ولا عضوية ولا مفتاح API. لا تُؤخذ ترجمة أي معرّب بلا رخصة أو إذن صريح؛ ذكر المصدر وحده لا يكفي.",
+      "rightsType": "own",
+      "source": "بحث 2026-12-21: لا عربية رسمية (6 لغات على Steam بلا عربية). تعريب عربي قائم مزعوم من NovaQuest/NovaQuest_ii عبر مناقشات Steam وفيديوهات يوتيوب فقط، بلا رابط تنزيل ولا رخصة ولا إذن إعادة توزيع/تخصيص ظاهر؛ لم يُؤخذ شيء. لا تعريب على Nexus (نحو 50 مودًا بلا عربي) ولا مستودع ترجمة على GitHub.",
+      "status": "in-translation",
+      "steamAppId": 302510,
+      "styles": [],
+      "testStatus": {
+        "code": "untested",
+        "note": "غير مختبرة داخل اللعبة: لا حزمة ولا ترجمة بعد، بحث وحقوق وغلاف فقط."
+      },
+      "title": "Ryse: Son of Rome",
+      "version": "research-2026-12-21",
+      "warnings": [
+        "فيها طور Gladiator تعاوني أونلاين للاعبين وقوائم صدارة؛ لم يُعثر على Anti-Cheat مخصص، لكن التعريب للقصة الفردية ويُعطَّل قبل أي لعب جماعي، ولا ضمان ضد الحظر أو كسر التزامن.",
+        "منشور NovaQuest الثاني عنوانه يذكر FSKN ولا يطابق اللعبة؛ ادعاء التعريب الكامل غير متحقق منه بملفات أو رخصة.",
+        "خط اللعبة ودعم RTL غير متحقق منهما؛ يحتاجان فحصًا على نسخة مالك قبل أي وعد."
+      ],
+      "distribution": {
+        "kind": "none",
+        "files": []
+      }
+    }
+  }
+}
