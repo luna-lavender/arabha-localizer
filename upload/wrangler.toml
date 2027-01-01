@@ -1,0 +1,26 @@
+name = "arabha-upload"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# حد الحزمة المضغوطة 10MB، وبعد فك الضغط 32MB
+[vars]
+MAX_PACKAGE_BYTES = "10485760"
+MAX_UNCOMPRESSED_BYTES = "33554432"
+
+# مخزن خاص لحزم النصوص. لا تجعله عامًا أبدًا، ولا تفعّل r2.dev له.
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "arabha-submissions-private"
+
+# طابور الطلبات والحالات. املأ database_id بعد إنشاء D1 (أو شغّل ./deploy.sh)
+[[d1_databases]]
+binding = "DB"
+database_name = "arabha-upload"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# الأسرار لا توضع هنا أبدًا. تُضبط بـ wrangler secret put:
+#   ADMIN_TOKEN          سر إدارة الطابور وتنزيل الحزم
+#   DISCORD_WEBHOOK_URL  اختياري: تنبيه روم إدارة خاص ببيانات وصفية فقط
+#   RATE_SALT            اختياري: ملح تهشيم حد المعدل
